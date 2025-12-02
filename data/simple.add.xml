@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+
+    <!-- Bus stops -->
+    <busStop id="stop1" lane="A0B0_0" startPos="50.0" endPos="80.0" friendlyPos="true">
+    <personCapacity>4</personCapacity>
+    </busStop>
+
+    <!-- Traffic lights -->
+    <tlLogic id="A1B1" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGrr"/>
+        <phase duration="3"  state="yyrr"/>
+        <phase duration="42" state="rrGG"/>
+        <phase duration="3"  state="rryy"/>
+    </tlLogic>
+
+    <!-- Route end indicators -->
+    <rerouter id="highway_entrance" edges="A0B0">
+        <interval begin="0" end="99999">
+            <destProbReroute id="A1B1"/>
+        </interval>
+    </rerouter>
+
+</additional>

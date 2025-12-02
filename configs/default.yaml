@@ -1,0 +1,41 @@
+project:
+  name: IntersectionGuardian
+  version: "1.0.0"
+  description: "Smart City Traffic Safety System with SUMO Integration"
+
+paths:
+  data_dir: data
+  raw_dir: data/raw
+  processed_dir: data/processed
+  models_dir: data/models
+  logs_dir: data/logs
+
+simulation:
+  sumo_home: ""   # set to your SUMO_HOME if needed
+  sumo_binary: "sumo-gui"  # or "sumo-gui"
+  step_length: 1.0
+
+logging:
+  level: INFO
+
+# Speed limits configuration
+speed_limits:
+  default: 50.0  # km/h
+  edges:  # Edge-specific speed limits
+    # "edge_1_to_2": 60.0
+    # "highway_entrance": 80.0
+
+# Safety zones around junctions (meters)
+safety_zones:
+  junction_1:
+    junction: "J1"
+    radius: 50.0
+  junction_2:
+    junction: "J2"
+    radius: 50.0
+
+# Safety monitoring parameters
+safety:
+  excessive_waiting_threshold: 60  # seconds
+  confusion_speed_threshold: 0.1   # m/s
+  confusion_waiting_threshold: 30  # seconds

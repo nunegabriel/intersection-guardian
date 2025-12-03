@@ -1,6 +1,6 @@
 # Intersection Guardian 🚦
 
-**Author:** Gabriel Nunekpeku <nune.gabriel.gn@gmail.com>
+**Authors:** Gabriel Nunekpeku <nune.gabriel.gn@gmail.com>, Edudzi Mamattah <medudzi@gmail.com>
 
 A modular smart-city traffic-safety system that monitors vehicle speeds, detects pedestrian crossings, and logs safety events with realistic urban-mobility simulation integration via SUMO + TraCI.
 
